@@ -1,2 +1,2 @@
 # lfsr
-Computerphile LFSR examples in Scheme
+Computerphile LFSR examples in Chez Scheme.
